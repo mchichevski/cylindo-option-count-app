@@ -7,7 +7,7 @@ import FeatureSelector from "./components/FeatureSelector.jsx";
 import ResultsTable from "./components/ResultsTable.jsx";
 import ErrorBanner from "./components/ErrorBanner.jsx";
 
-import useCustomerCatalog from "./hooks/UseCustomerCatalog.js";
+import useCustomerCatalog from "./hooks/useCustomerCatalog.js";
 
 export default function App() {
   const [customerId, setCustomerId] = useState("");
